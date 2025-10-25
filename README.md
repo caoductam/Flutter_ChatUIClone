@@ -1,4 +1,3 @@
-```markdown
 # Flutter_ChatUIClone
 
 Một giao diện chat sạch và hiện đại xây dựng bằng Flutter. Mục tiêu của dự án này là mô phỏng các thành phần giao diện phổ biến của ứng dụng chat (danh sách tin nhắn, bong bóng tin nhắn, thanh nhập, avatar, trạng thái gửi/đọc, đính kèm, v.v.) dùng dữ liệu demo cục bộ — thuận tiện để làm mẫu, thử nghiệm UI hoặc tích hợp vào ứng dụng thực tế.
@@ -192,5 +191,3 @@ Mã nguồn được cấp phép theo MIT License — xem file `LICENSE` để b
 
 Tác giả: caoductam  
 Repository: https://github.com/caoductam/Flutter_ChatUIClone
-
-```
